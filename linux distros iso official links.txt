@@ -1,0 +1,35 @@
+mint iso:
+https://linuxmint.com/download.php
+(verefied\/)
+
+
+fedora (work station) iso:
+https://fedoraproject.org/workstation/download/
+(verefied \/)
+
+
+arch iso:
+https://archlinux.org/download/
+(verefied\/)
+
+
+parrot OS iso:
+https://parrotsec.org/download/
+(verefied\/)
+
+
+gentoo iso:
+https://www.gentoo.org/downloads/
+(verefied \/)
+
+
+kali iso:
+https://www.kali.org/get-kali/#kali-installer-images
+(verefied \/)
+
+
+red hat iso:
+https://access.redhat.com/downloads
+(verefied)
+(install need account)
+
